@@ -1,0 +1,2 @@
+# XcoreOSCode
+Build from VSCode
